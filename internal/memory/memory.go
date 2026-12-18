@@ -26,7 +26,7 @@ func New(length, maxValue int) *Memory {
 }
 
 func (m *Memory) SetCursor(index int) error {
-	if 0 < index && index < m.maxValue {
+	if 0 < index && index < m.length {
 		m.cursor = index
 		return nil
 	}
